@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ARYF VEX | Video Animation Showcase</title>
+    <meta name="description" content="Premium video animation and creative AI agency showcase.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-core"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand glow-text" href="#home">
+                <i class="fa-solid fa-layer-group"></i> LUMINA.
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#showcase">Showcase</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a class="btn btn-glow w-100" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollBar"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="hero-bg-slider swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Using high-res images for Ken Burns effect -->
+                <div class="swiper-slide"><div class="ken-burns-img" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');"></div></div>
+                <div class="swiper-slide"><div class="ken-burns-img" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');"></div></div>
+                <div class="swiper-slide"><div class="ken-burns-img" style="background-image: url('https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');"></div></div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="container position-relative z-3">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <span class="badge badge-glow mb-3" data-aos="fade-down" data-aos-duration="1000">Next-Gen Animation Studio</span>
+                    <h1 class="hero-title mb-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                        We Create <br>
+                        <span id="typed-text" class="gradient-text"></span>
+                    </h1>
+                    <p class="hero-subtitle mb-5" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                        Transforming static concepts into cinematic visual experiences. Step into the future of digital artistry with our premium showcase.
+                    </p>
+                    <div class="hero-btns" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                        <a href="#showcase" class="btn btn-glow btn-lg me-3 mb-3 mb-sm-0">
+                            <i class="fa-solid fa-play me-2"></i> View Showcase
+                        </a>
+                        <a href="#contact" class="btn btn-outline-glow btn-lg">
+                            Let's Talk <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding position-relative">
+        <div class="glow-orb orb-1"></div>
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="about-image-wrapper tilt-effect">
+                        <div class="about-img-main" style="background-image: url('https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="about-img-float float-animation" style="background-image: url('https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80');"></div>
+                        <div class="experience-badge glass-card">
+                            <h3 class="counter" data-target="10">0</h3>
+                            <p>Years of<br>Excellence</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <h2 class="section-title mb-4">Redefining <span class="gradient-text">Visual Reality</span></h2>
+                    <p class="text-muted mb-4 lead">We are a collective of visionaries, merging art with technology to deliver stunning cinematic experiences using cutting-edge techniques.</p>
+                    <p class="text-muted mb-5">Our studio specializes in transforming simple imagery into captivating narratives. Through advanced motion algorithms and profound aesthetic intuition, we craft visual stories that leave a lasting impact.</p>
+                    
+                    <div class="row gy-4 mb-5">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-box me-3">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 text-white">Visual Magic</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-box me-3">
+                                    <i class="fa-solid fa-vr-cardboard"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 text-white">Immersive Tech</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#services" class="btn btn-glow">Discover Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Showcase Section -->
+    <section id="showcase" class="section-padding bg-darker">
+        <div class="container">
+            <div class="text-center mb-5 pb-3" data-aos="fade-up" data-aos-duration="1000">
+                <span class="text-accent text-uppercase fw-bold tracking-wider">Portfolio</span>
+                <h2 class="section-title mt-2">Cinematic <span class="gradient-text">Gallery</span></h2>
+                <p class="text-muted mx-auto mt-3" style="max-width: 600px;">Explore our finest works, animated dynamically to provide a breathtaking viewing experience.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="d-flex justify-content-center flex-wrap mb-5 gap-2 filter-group" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <button class="btn btn-filter active" data-filter="all">All</button>
+                <button class="btn btn-filter" data-filter="3d">3D Art</button>
+                <button class="btn btn-filter" data-filter="motion">Motion</button>
+                <button class="btn btn-filter" data-filter="vfx">VFX</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="row g-4 gallery-grid" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                <!-- Item 1 -->
+                <div class="col-md-6 col-lg-4 gallery-item 3d">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Abstract Dimensions</h4>
+                                <p>3D Visualization</p>
+                                <a href="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="col-md-6 col-lg-4 gallery-item motion">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Cyber City</h4>
+                                <p>Motion Graphics</p>
+                                <a href="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="col-md-6 col-lg-4 gallery-item vfx">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Neon Nights</h4>
+                                <p>Visual Effects</p>
+                                <a href="https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="col-md-6 col-lg-4 gallery-item 3d">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Fluid Dynamics</h4>
+                                <p>3D Simulation</p>
+                                <a href="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="col-md-6 col-lg-4 gallery-item motion">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Ethereal Waves</h4>
+                                <p>Motion Art</p>
+                                <a href="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="col-md-6 col-lg-4 gallery-item vfx">
+                    <div class="portfolio-card tilt-effect">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h4>Quantum Realm</h4>
+                                <p>Compositing</p>
+                                <a href="https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" class="lightbox-btn"><i class="fa-solid fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 pt-4">
+                <a href="#" class="btn btn-outline-glow">Load More Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding position-relative overflow-hidden">
+        <div class="glow-orb orb-2"></div>
+        <div class="container">
+            <div class="row mb-5 pb-3">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <h2 class="section-title">Premium <span class="gradient-text">Services</span></h2>
+                    <p class="text-muted mt-3">Comprehensive visual solutions tailored for modern brands seeking to dominate the digital landscape.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="0">
+                    <div class="service-card glass-card h-100">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h4 class="text-white mb-3">3D Animation</h4>
+                        <p class="text-muted mb-0">High-fidelity 3D modeling, texturing, and rendering that brings your wildest concepts to lifelike reality.</p>
+                        <div class="service-hover-bg" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="service-card glass-card h-100">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-film"></i>
+                        </div>
+                        <h4 class="text-white mb-3">Motion Graphics</h4>
+                        <p class="text-muted mb-0">Dynamic typography, logo reveals, and explainer animations designed to capture and hold attention.</p>
+                        <div class="service-hover-bg" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <div class="service-card glass-card h-100">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h4 class="text-white mb-3">VFX & Compositing</h4>
+                        <p class="text-muted mb-0">Seamless integration of visual effects into live-action footage for cinematic storytelling.</p>
+                        <div class="service-hover-bg" style="background-image: url('https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics-section position-relative py-5">
+        <div class="parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');"></div>
+        <div class="overlay-dark"></div>
+        <div class="container position-relative z-2 py-5">
+            <div class="row g-4 text-center" id="counter-section">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="0">
+                    <div class="stat-item glass-card py-4">
+                        <h2 class="stat-number gradient-text"><span class="counter" data-target="250">0</span>+</h2>
+                        <p class="stat-text mb-0">Projects Done</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="stat-item glass-card py-4">
+                        <h2 class="stat-number gradient-text"><span class="counter" data-target="120">0</span></h2>
+                        <p class="stat-text mb-0">Happy Clients</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="stat-item glass-card py-4">
+                        <h2 class="stat-number gradient-text"><span class="counter" data-target="15">0</span></h2>
+                        <p class="stat-text mb-0">Awards Won</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="stat-item glass-card py-4">
+                        <h2 class="stat-number gradient-text"><span class="counter" data-target="50">0</span>M</h2>
+                        <p class="stat-text mb-0">Views Generated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding bg-darker">
+        <div class="container">
+            <div class="text-center mb-5 pb-3" data-aos="fade-up" data-aos-duration="1000">
+                <h2 class="section-title">Client <span class="gradient-text">Voices</span></h2>
+            </div>
+            
+            <div class="row justify-content-center" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <div class="col-lg-8">
+                    <div class="swiper testimonialSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial-card glass-card text-center p-5">
+                                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                                    <p class="testimonial-text mb-4">"Lumina transformed our brand identity with their breathtaking 3D animations. The level of detail and fluidity is unmatched. They don't just animate; they breathe life into concepts."</p>
+                                    <div class="client-info">
+                                        <div class="client-img mx-auto mb-3" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80');"></div>
+                                        <h5 class="text-white mb-1">David Chen</h5>
+                                        <span class="text-accent text-sm">Creative Director, Nexa</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-card glass-card text-center p-5">
+                                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                                    <p class="testimonial-text mb-4">"Working with this studio was a game-changer. The cinematic quality of our product reveal video helped us double our pre-orders. Absolutely phenomenal work."</p>
+                                    <div class="client-info">
+                                        <div class="client-img mx-auto mb-3" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80');"></div>
+                                        <h5 class="text-white mb-1">Sarah Jenkins</h5>
+                                        <span class="text-accent text-sm">CEO, TechNova</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-card glass-card text-center p-5">
+                                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                                    <p class="testimonial-text mb-4">"Their motion graphics are fluid, dynamic, and perfectly paced. The team's ability to understand our vision and elevate it beyond our expectations is incredible."</p>
+                                    <div class="client-info">
+                                        <div class="client-img mx-auto mb-3" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80');"></div>
+                                        <h5 class="text-white mb-1">Marcus Thorne</h5>
+                                        <span class="text-accent text-sm">Marketing VP, OmniCorp</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination mt-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-padding position-relative">
+        <div class="glow-orb orb-3"></div>
+        <div class="container">
+            <div class="text-center mb-5 pb-3" data-aos="fade-up" data-aos-duration="1000">
+                <h2 class="section-title">Transparent <span class="gradient-text">Pricing</span></h2>
+                <p class="text-muted mx-auto mt-3" style="max-width: 600px;">Choose a tier that fits your project scope. High-end quality across all packages.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Basic Plan -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="0">
+                    <div class="pricing-card glass-card h-100">
+                        <div class="pricing-header border-bottom border-secondary pb-4 mb-4">
+                            <h4 class="text-white mb-2">Essential</h4>
+                            <p class="text-muted mb-3">For short social media clips</p>
+                            <h2 class="price gradient-text display-4 fw-bold mb-0"><span>$</span>999</h2>
+                        </div>
+                        <ul class="pricing-features list-unstyled mb-5">
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Up to 15s Animation</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> 2D Motion Graphics</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Royalty-Free Music</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> 2 Revisions</li>
+                            <li class="text-muted"><i class="fa-solid fa-xmark me-2"></i> Source Files</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-glow w-100 mt-auto">Choose Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="pricing-card glass-card pricing-popular h-100">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header border-bottom border-secondary pb-4 mb-4">
+                            <h4 class="text-white mb-2">Cinematic</h4>
+                            <p class="text-muted mb-3">For premium brand reveals</p>
+                            <h2 class="price gradient-text display-4 fw-bold mb-0"><span>$</span>2499</h2>
+                        </div>
+                        <ul class="pricing-features list-unstyled mb-5">
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Up to 60s Animation</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> 3D & Advanced VFX</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Custom Sound Design</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> 5 Revisions</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Source Files Included</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-glow w-100 mt-auto">Choose Plan</a>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <div class="pricing-card glass-card h-100">
+                        <div class="pricing-header border-bottom border-secondary pb-4 mb-4">
+                            <h4 class="text-white mb-2">Studio</h4>
+                            <p class="text-muted mb-3">Full campaign visual suite</p>
+                            <h2 class="price gradient-text display-4 fw-bold mb-0">Custom</h2>
+                        </div>
+                        <ul class="pricing-features list-unstyled mb-5">
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Unlimited Duration</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Full Pipeline Production</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Dedicated Team</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Unlimited Revisions</li>
+                            <li><i class="fa-solid fa-check text-accent me-2"></i> Commercial Rights</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-glow w-100 mt-auto">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding bg-darker">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5 pb-3" data-aos="fade-up" data-aos-duration="1000">
+                        <h2 class="section-title">Common <span class="gradient-text">Questions</span></h2>
+                    </div>
+
+                    <div class="accordion custom-accordion" id="faqAccordion" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                        <div class="accordion-item glass-card mb-3 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the typical turnaround time for a 3D animation project?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Depending on the complexity, a standard 60-second 3D animation takes between 3 to 6 weeks. This includes concept art, modeling, texturing, animation, and final render.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item glass-card mb-3 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Do I need to provide assets (like 3D models)?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Not necessarily! While we can work with existing CAD or 3D assets to speed up the process, our studio is fully equipped to create all necessary models and assets from scratch based on your concepts or references.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item glass-card mb-3 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can we request revisions after the final render?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    We structure our pipeline to involve client approval at every major step (animatic, modeling, lighting). This minimizes the need for major revisions after final render. However, minor tweaks are included in our packages.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding position-relative">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">
+                    <h2 class="section-title mb-4">Let's Create <br><span class="gradient-text">Something Epic</span></h2>
+                    <p class="text-muted mb-5">Ready to elevate your visual identity? Drop us a line and our creative directors will get back to you within 24 hours.</p>
+                    
+                    <div class="contact-info">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="icon-box me-4 glow-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-white mb-1">Email Us</h5>
+                                <p class="text-muted mb-0">hello@luminastudio.com</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="icon-box me-4 glow-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-white mb-1">Studio</h5>
+                                <p class="text-muted mb-0">124 Cyber Avenue, Neo City</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="contact-form glass-card p-4 p-md-5">
+                        <form id="contactForm">
+                            <div class="form-floating mb-4">
+                                <input type="text" class="form-control" id="nameInput" placeholder="Name" required>
+                                <label for="nameInput">Your Name</label>
+                            </div>
+                            <div class="form-floating mb-4">
+                                <input type="email" class="form-control" id="emailInput" placeholder="Email" required>
+                                <label for="emailInput">Email Address</label>
+                            </div>
+                            <div class="form-floating mb-4">
+                                <select class="form-select" id="serviceSelect">
+                                    <option selected>Select Service...</option>
+                                    <option value="1">3D Animation</option>
+                                    <option value="2">Motion Graphics</option>
+                                    <option value="3">VFX</option>
+                                </select>
+                                <label for="serviceSelect">Interested In</label>
+                            </div>
+                            <div class="form-floating mb-4">
+                                <textarea class="form-control" id="messageInput" placeholder="Message" style="height: 120px" required></textarea>
+                                <label for="messageInput">Project Details</label>
+                            </div>
+                            <button type="submit" class="btn btn-glow w-100">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-darker pt-5 pb-3 border-top border-secondary position-relative">
+        <div class="container pt-4">
+            <div class="row gy-4 mb-5">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand glow-text fs-3 mb-3 d-inline-block" href="#home">
+                        <i class="fa-solid fa-layer-group"></i> LUMINA.
+                    </a>
+                    <p class="text-muted mb-4 pe-lg-4">Crafting futuristic visual experiences through cutting-edge animation and motion design.</p>
+                    <div class="social-links d-flex gap-3">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-dribbble"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-behance"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#showcase">Showcase</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">3D Animation</a></li>
+                        <li><a href="#">Motion Design</a></li>
+                        <li><a href="#">VFX Post</a></li>
+                        <li><a href="#">Concept Art</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p class="text-muted mb-3">Subscribe for the latest reels and studio news.</p>
+                    <div class="newsletter-form position-relative">
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn-glow position-absolute top-0 end-0 h-100 border-0 px-3"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row border-top border-secondary pt-3 mt-3">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="text-muted small mb-0">&copy; 2026 Lumina Studio. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="text-muted small mb-0">Designed for the Future</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <a href="#home" class="scroll-top-btn" id="scrollTopBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <span class="lightbox-close"><i class="fa-solid fa-xmark"></i></span>
+        <img class="lightbox-content" id="lightboxImg">
+    </div>
+
+    <!-- Scripts -->
+    <!-- jQuery (required for some Bootstrap plugins or general ease, though we use vanilla JS mostly) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
